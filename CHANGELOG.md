@@ -4,6 +4,9 @@ Notable changes to the site, newest first. Format based on [Keep a Changelog](ht
 
 ## [Unreleased]
 
+### Changed
+- Tutoring rates are now $70 per hour online (was $60) and $100 per hour in person (was $90), on Home, Tutoring and the Cal.com Tutoring Session description.
+
 ## [1.1.0] - 2026-10-27
 
 Home's four doors become "the Study": a small 3D room of Carson's own things, with his dog Dexter.

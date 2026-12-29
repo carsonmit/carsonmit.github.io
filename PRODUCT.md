@@ -80,7 +80,7 @@ Facts behind the bio: Santa Barbara City College 2019–2021, five associate's d
 - Levels: all levels.
 - Format: online, or in person in South Orange County, California.
 - Subjects: listed in `content/subjects.md`, which the owner edits himself; the site reads the list from that file. Grouped by level (owner, 2026-10-26): High School (Algebra I, Algebra II, Geometry, Precalculus), College (Calculus, Linear Algebra, Discrete Math, Probability Theory, Combinatorics), Advanced College (Abstract Algebra, Real Analysis).
-- Rates (real, supplied by the owner): $60 per hour online, $90 per hour in person (raised from $80, owner 2026-10-26).
+- Rates (real, supplied by the owner): $70 per hour online, $100 per hour in person (raised from $60 and $90, owner 2026-12-29).
 - How to book: the two Cal.com booking pages (see Links); students propose up to three times and Carson confirms one. Email also works.
 - Payment: after the lesson, by Zelle, PayPal or Apple Cash (owner, 2026-10-25).
 
